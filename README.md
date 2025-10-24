@@ -12,3 +12,6 @@ This is a CLI application to manage tasks, built using Golang.
 
 ## Repository URL
 https://github.com/lindasantika08/task-tracker
+
+## Project Page URL
+https://roadmap.sh/projects/task-tracker
